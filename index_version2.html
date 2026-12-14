@@ -931,7 +931,7 @@ const A_rt_sec = aTask ? (aTask.rt / 1000).toFixed(2) : '';
     const qualtricsSurveyID = 'SV_9LlAiV46s0DUXxc';
     const qualtricsBaseURL = 'https://merceruniversity.co1.qualtrics.com/jfe/form/';
     const prolificCompletionCode = getQueryParam('cc') || 'NO_CODE';
-    const redirectURL = `https://app.prolific.co/submissions/complete?cc=${prolificCompletionCode}`;
+    const redirectURL = `https://merceruniversity.co1.qualtrics.com/jfe/form/SV_bpbg4NMhVHRUGRU?TASK=MATCH_COMPLETE&PROLIFIC_PID=${encodeURIComponent(prolificPID)}&STUDY_ID=${encodeURIComponent(studyID)}&SESSION_ID=${encodeURIComponent(sessionID)}`;
 
     // Convert data to URL parameters
     const itemReportStr = encodeURIComponent(JSON.stringify(summaryData.item_report));
